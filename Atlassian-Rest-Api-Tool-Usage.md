@@ -4,7 +4,7 @@ Just download a [jar file](https://github.com/totallytot/atlassian-rest-api-tool
 ***
 
 ### Configuration
-Open atlassian-rest-api-tool.jar and update config.properties file with your credentials.
+Open atlassian-rest-api-tool.jar and update config.properties file with your credentials and a file path for input data.
 
 ***
 
