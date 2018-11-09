@@ -18,6 +18,7 @@ Open atlassian-rest-api-tool.jar and update config.properties file with your cre
 * jira [Base URL] -cf - generates custom fields report. The output is xlsx file located in the  same dir as jar file;
 * jira [Base URL] -ws - generates workflow statuses report. The output is xlsx file located in the same dir as jar file;
 * jira [Base URL] -rws - removes workflow schemes based on input data. Input format: Workflow scheme ids. One id per line;
+* jirac [Base URL] -uv id - updates version picker field based on input data. Input format: issuekey,value1,value2. One issue key per line
 
 ***
 
@@ -25,3 +26,4 @@ Open atlassian-rest-api-tool.jar and update config.properties file with your cre
 * java -jar atlassian-rest-api-tool.jar -version
 * java -jar atlassian-rest-api-tool.jar jira http://localhost:8090 -it
 * java -jar atlassian-rest-api-tool.jar crowd http://localhost:8095/crowd -cu
+* java -jar atlassian-rest-api-tool.jar jirac https://vivivi.atlassian.net -uv 10030
